@@ -1,0 +1,30 @@
+{
+  "api_key": "your-api-key-here",
+  "base_url": "https://api.siliconflow.cn/v1",
+  "model": "Pro/moonshotai/Kimi-K2.5",
+  "workspace": ".",
+  "max_iterations": 32,
+  "identity_file": "identify.md",
+  "feishu": {
+    "app_id": "your-feishu-app-id",
+    "app_secret": "your-feishu-app-secret"
+  },
+  "qq": {
+    "app_id": "your-qq-app-id",
+    "app_secret": "your-qq-app-secret"
+  },
+  "web": {
+    "host": "0.0.0.0",
+    "port": 8080
+  },
+  "mcp_servers": {
+    "poetry": {
+      "command": "python",
+      "args": ["mcp_servers/poetry_server.py"]
+    },
+    "memo": {
+      "command": "python",
+      "args": ["mcp_servers/memo_server.py"]
+    }
+  }
+}
